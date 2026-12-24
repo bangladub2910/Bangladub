@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Bangladub",
+    "slug": "bangladub",
+    "version": "1.0.0",
+    "scheme": "bangladub",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "plugins": ["expo-router"]
+  }
+}
