@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.expo/
+dist/
+build/
+*.apk
+*.aab
+*.ipa
+.env
+.env.*
+*.pem
+.DS_Store
+Thumbs.db
